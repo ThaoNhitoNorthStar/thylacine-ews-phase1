@@ -1,0 +1,17 @@
+reliability_tier,window,usable_records,active_years,unique_st_proxy_cells
+all_usable (1-5 + specimen),1840-1940,265,35,255
+all_usable (1-5 + specimen),1910-1940,259,30,249
+all_usable (1-5 + specimen),1910-1985,982,75,954
+all_usable (1-5 + specimen),1866-2019,1206,112,1170
+tier_high_3plus_and_specimen,1840-1940,265,35,255
+tier_high_3plus_and_specimen,1910-1940,259,30,249
+tier_high_3plus_and_specimen,1910-1985,827,75,808
+tier_high_3plus_and_specimen,1866-2019,969,110,948
+tier_strict_4plus_and_specimen,1840-1940,251,35,241
+tier_strict_4plus_and_specimen,1910-1940,245,30,235
+tier_strict_4plus_and_specimen,1910-1985,664,75,648
+tier_strict_4plus_and_specimen,1866-2019,768,109,750
+tier_max_5_only,1840-1940,222,30,213
+tier_max_5_only,1910-1940,222,30,213
+tier_max_5_only,1910-1985,412,72,402
+tier_max_5_only,1866-2019,433,84,423

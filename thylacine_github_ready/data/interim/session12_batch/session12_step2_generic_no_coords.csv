@@ -1,0 +1,4 @@
+record_id,source_type,source_ref,year,month,day,locality_raw,decimalLatitude,decimalLongitude,count_individuals,reliability_or_status,notes,in_session11_pilot,attr_1_time,attr_2_locality_coord,attr_3_individual_count,attr_4_health_disease_status,ambiguity_flags,confidence_tier
+1402,ttsrd_sighting,TTSRD:1402,1911.0,8.0,,Unknown locality,,,1,5,source=BWBrook/ttsrd_open,0,1911-08-??,Unknown locality,1,rel/status=5,"missing_day, generic_locality, missing_coordinates",ambiguous_quarantine
+1403,ttsrd_sighting,TTSRD:1403,1915.0,9.0,,Unknown locality,,,1,5,source=BWBrook/ttsrd_open,0,1915-09-??,Unknown locality,1,rel/status=5,"missing_day, generic_locality, missing_coordinates",ambiguous_quarantine
+1430,ttsrd_sighting,TTSRD:1430,1924.0,,,Unknown locality,,,1,5,source=BWBrook/ttsrd_open,0,1924-??-??,Unknown locality,1,rel/status=5,"missing_month, generic_locality, missing_coordinates",ambiguous_quarantine
