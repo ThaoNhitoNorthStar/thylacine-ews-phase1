@@ -1,6 +1,0 @@
-audit_bucket,recommended_action,sample_count_out_of_40
-clean_standard_locality,Keep as-is (trim/normalize whitespace only),19
-metadata_plus_standard_locality,Separate structured metadata tag from locality string,11
-abbreviated_locality,Expand/standardize abbreviation & normalize whitespace/casing,4
-historical_or_niche_toponym,Verify historical/regional toponym against Tasmania gazetteer,4
-metadata_plus_historical_toponym,Extract metadata tag; verify historical toponym against gazetteer,2
