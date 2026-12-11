@@ -1,0 +1,22 @@
+﻿# Large compressed archives & raster/binary raw payloads
+*.zip
+*.7z
+*.tar.gz
+
+# Python bytecode & virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# OS & editor artifacts
+Thumbs.db
+desktop.ini
+.DS_Store
+.vscode/
+.idea/
