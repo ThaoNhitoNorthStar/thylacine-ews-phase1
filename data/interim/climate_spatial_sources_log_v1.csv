@@ -1,0 +1,3 @@
+source_id,provider,period_or_version,url,local_raw_file,status
+worldclim_2.1_bio_2.5m,WorldClim v2.1,"1970-2000 climatology (v2.1, 2.5 arc-min)",https://geodata.ucdavis.edu/climate/worldclim/2_1/base/wc2.1_2.5m_bio.zip,data/raw/worldclim_v2.1_bio_2.5m_raw_v1.zip,downloaded
+worldclim_2.1_elev_2.5m,WorldClim v2.1,"1970-2000 climatology (v2.1, 2.5 arc-min)",https://geodata.ucdavis.edu/climate/worldclim/2_1/base/wc2.1_2.5m_elev.zip,data/raw/worldclim_v2.1_elev_2.5m_raw_v1.zip,downloaded

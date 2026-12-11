@@ -1,0 +1,5 @@
+window,years,records,active_years,zero_years,records_with_coords,active_coord_years
+1840-1940 (initial audit window),101,284,35,66,280,35
+1910-1940 (early TTSRD era),31,275,30,1,271,30
+1910-1985 (dense historical-modern core),76,1007,75,1,998,75
+1866-2019 (entire seed span),154,1239,112,42,1230,112
